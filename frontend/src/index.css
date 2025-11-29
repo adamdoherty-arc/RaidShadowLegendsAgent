@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-rsl-darker text-white;
+}
+
+.affinity-magic { @apply text-blue-400; }
+.affinity-spirit { @apply text-green-400; }
+.affinity-force { @apply text-red-400; }
+.affinity-void { @apply text-purple-400; }
+
+.rarity-common { @apply text-gray-400; }
+.rarity-uncommon { @apply text-green-400; }
+.rarity-rare { @apply text-blue-400; }
+.rarity-epic { @apply text-purple-400; }
+.rarity-legendary { @apply text-yellow-400; }

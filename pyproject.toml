@@ -1,0 +1,24 @@
+[project]
+name = "raid-team-manager"
+version = "0.1.0"
+description = "Manage Raid Shadow Legends characters and find optimal team combinations"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "raidtoolkit>=0.7.0",
+    "pydantic>=2.0.0",
+    "typer>=0.9.0",
+    "rich>=13.0.0",
+    "sqlalchemy>=2.0.0",
+    "numpy>=1.24.0",
+]
+
+[project.scripts]
+raid = "src.cli:app"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
